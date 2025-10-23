@@ -1,24 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
-
+import "./App.css";
+import Main from "./components/Main";
+import Header from "./components/Header";
+// import { useState, useEffect } from "react";
 function App() {
+  
+  // const [starWarsData, setStarWarsData] = useState(null);
+  // const [count, setCount] = useState(1);
+  // // console.log("Rendered!")
+
+  // useEffect(() => {
+  //   console.log("Effect Ran");
+  //   console.log(count);
+  //   fetch(`https://swapi.dev/api/people/${count}/`)
+  //     .then((res) => res.json())
+  //     .then((data) => setStarWarsData(data));
+  // }, [count]);
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+    <Header />
+    <Main />
+
+      {/* <div>
+        <button onClick={() => setCount((prev) => prev + 1)}>
+          Get next character
+        </button>
+        <pre>{JSON.stringify(starWarsData, null, 2)}</pre>
+      </div> */}
+    </>
   );
 }
 
